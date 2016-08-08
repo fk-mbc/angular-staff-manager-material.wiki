@@ -1,4 +1,5 @@
-How to handle usergoup permissions ?
+## How to handle usergoup permissions ?
+
 For example: "admin" can edit usergoup or edit all users   
 
 1. Idea: Integrate it in the models
