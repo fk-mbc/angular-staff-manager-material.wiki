@@ -5,8 +5,12 @@
 * title
 * departement
 * position
+* weblink
 * email
 * phone
 * birthday
 * gender
 * image
+* password
+* salt
+
