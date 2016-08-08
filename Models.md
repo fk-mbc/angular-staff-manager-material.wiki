@@ -13,6 +13,13 @@
 * image
 * password
 * salt
+* usergroup
 * created
 * updated
 
+## Usergroup Model
+* id
+* title
+* description
+* created
+* updated
