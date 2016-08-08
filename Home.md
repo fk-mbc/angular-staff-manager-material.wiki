@@ -3,7 +3,9 @@ Welcome to the ng-staff-manager-material wiki!
 ## Requirements
 
 ### Code base & enviroment
-
-* google material (principles)
+Frontend:
+* google material (principles, https://material.google.com/)
 * angluarJS material (https://material.angularjs.org/latest/) 
 * yeoman angular generator (https://github.com/yeoman/generator-angular)
+
+Backend:
