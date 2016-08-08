@@ -13,4 +13,6 @@
 * image
 * password
 * salt
+* created
+* updated
 
