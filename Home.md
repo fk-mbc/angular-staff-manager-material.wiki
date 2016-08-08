@@ -2,7 +2,7 @@ Welcome to the ng-staff-manager-material wiki!
 
 ## Requirements
 
-### Systemfeatures
+### Features
 
 ### Code base & enviroment
 Frontend:
