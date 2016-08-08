@@ -11,5 +11,5 @@ Frontend:
 * yeoman angular generator (https://github.com/yeoman/generator-angular)
 
 Backend:
-* REST API simulated (at start)
+* REST API simulated (at start with: https://github.com/typicode/json-server)
 
