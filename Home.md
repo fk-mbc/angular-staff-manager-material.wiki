@@ -9,3 +9,4 @@ Frontend:
 * yeoman angular generator (https://github.com/yeoman/generator-angular)
 
 Backend:
+* REST API simulated (at start)
