@@ -7,3 +7,8 @@ For example: "admin" can edit usergoup or edit all users
 
 
 * ~~add Grunt injector~~
+* ~~restructure project like john papa approach~~
+* ~~reconfigure watchers~~
+* ~~add angular material~~
+* ~~set up basic template~~
+
