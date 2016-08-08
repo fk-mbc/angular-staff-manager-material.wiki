@@ -2,6 +2,8 @@ Welcome to the ng-staff-manager-material wiki!
 
 ## Requirements
 
+### Systemfeatures
+
 ### Code base & enviroment
 Frontend:
 * google material (principles, https://material.google.com/)
@@ -10,3 +12,4 @@ Frontend:
 
 Backend:
 * REST API simulated (at start)
+
